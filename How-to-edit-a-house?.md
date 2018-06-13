@@ -1,0 +1,1 @@
+To edit a house, a House Admin must use command, /houseedit. First he has to Enter the House ID which he wants to edit, which can be shown on the House Icon. After that, several options which are changeable by House Admin will appear. He can choose any option to proceed to editing that part.

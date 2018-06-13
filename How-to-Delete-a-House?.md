@@ -1,0 +1,1 @@
+To Delete a house, a House Admin must do, /deletehouse while at a House Icon. House Admin can use /deleteallhouses to delete all houses from the databse.
